@@ -1,8 +1,24 @@
-# pytest cache directory #
+# Pune Rent Check (v1)
 
-This directory contains data from the pytest's cache plugin,
-which provides the `--lf` and `--ff` options, as well as the `cache` fixture.
+Shows the true monthly cost of a rented flat and compares the rent with similar flats.
 
-**Do not** commit this to version control.
+## Features
+- True cost: rent, maintenance, parking, water, deposit interest, brokerage
+- Typical rent range and median
+- Negotiation note
+- Rent submission
 
-See [the docs](https://docs.pytest.org/en/stable/how-to/cache.html) for more information.
+Seed data is made up for demonstration, not market data.
+
+## Stack
+FastAPI, MongoDB, HTML, CSS, JavaScript
+
+## Run (needs MongoDB)
+    cd backend
+    python -m pip install -r requirements.txt
+    python seed.py
+    python -m uvicorn app:app --reload
+
+## Roadmap
+- v2: real data, moderation, React frontend, deployment
+- v3: commute search, more filters, ML if it beats the median
